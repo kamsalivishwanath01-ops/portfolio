@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        🛒 <span>ShopEase</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-right">
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+            🔍
+        </div>
+
+        <button class="cart-button" onclick="openCart()">
+            🛒 Cart
+            <span id="cartCount">0</span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Welcome to ShopEase</h1>
+
+        <p>
+            Discover amazing products at the best prices.
+        </p>
+
+        <a href="#products" class="shop-button">
+            Shop Now
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products-section" id="products">
+
+    <div class="section-title">
+
+        <h2>Our Products</h2>
+
+        <p>
+            Choose from our collection of quality products.
+        </p>
+
+    </div>
+
+
+    <div class="products-grid" id="productsGrid">
+
+
+        <!-- PRODUCT 1 -->
+
+        <div
+            class="product-card"
+            data-name="Wireless Headphones"
+        >
+
+            <div class="discount">
+                -20%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+                alt="Wireless Headphones"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Electronics
+                </p>
+
+                <h3>
+                    Wireless Headphones
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(120)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹2,399
+
+                    <del>
+                        ₹2,999
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Wireless Headphones',
+                        2399,
+                        'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+
+        <div
+            class="product-card"
+            data-name="Smart Watch"
+        >
+
+            <div class="discount">
+                -15%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+                alt="Smart Watch"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Electronics
+                </p>
+
+                <h3>
+                    Smart Watch
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(95)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹3,399
+
+                    <del>
+                        ₹3,999
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Smart Watch',
+                        3399,
+                        'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3 -->
+
+        <div
+            class="product-card"
+            data-name="Denim Jacket"
+        >
+
+            <div class="discount">
+                -25%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80"
+                alt="Denim Jacket"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Fashion
+                </p>
+
+                <h3>
+                    Denim Jacket
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(80)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹1,499
+
+                    <del>
+                        ₹1,999
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Denim Jacket',
+                        1499,
+                        'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4 -->
+
+        <div
+            class="product-card"
+            data-name="Running Shoes"
+        >
+
+            <div class="discount">
+                -30%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                alt="Running Shoes"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Shoes
+                </p>
+
+                <h3>
+                    Running Shoes
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(150)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹2,099
+
+                    <del>
+                        ₹2,999
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Running Shoes',
+                        2099,
+                        'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+
+        <div
+            class="product-card"
+            data-name="Laptop Backpack"
+        >
+
+            <div class="discount">
+                -20%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+                alt="Laptop Backpack"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Bags
+                </p>
+
+                <h3>
+                    Laptop Backpack
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(75)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹1,299
+
+                    <del>
+                        ₹1,699
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Laptop Backpack',
+                        1299,
+                        'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6 -->
+
+        <div
+            class="product-card"
+            data-name="White T-Shirt"
+        >
+
+            <div class="discount">
+                -10%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80"
+                alt="White T-Shirt"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Fashion
+                </p>
+
+                <h3>
+                    White T-Shirt
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(110)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹699
+
+                    <del>
+                        ₹799
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'White T-Shirt',
+                        699,
+                        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 7 -->
+
+        <div
+            class="product-card"
+            data-name="Smartphone"
+        >
+
+            <div class="discount">
+                -18%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80"
+                alt="Smartphone"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Electronics
+                </p>
+
+                <h3>
+                    Smartphone
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(210)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹18,999
+
+                    <del>
+                        ₹22,999
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Smartphone',
+                        18999,
+                        'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 8 -->
+
+        <div
+            class="product-card"
+            data-name="Sunglasses"
+        >
+
+            <div class="discount">
+                -35%
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
+                alt="Sunglasses"
+            >
+
+            <div class="product-info">
+
+                <p class="category">
+                    Accessories
+                </p>
+
+                <h3>
+                    Sunglasses
+                </h3>
+
+                <div class="rating">
+                    ★★★★★
+                    <span>(60)</span>
+                </div>
+
+                <div class="price">
+
+                    ₹899
+
+                    <del>
+                        ₹1,399
+                    </del>
+
+                </div>
+
+                <button
+                    class="add-cart"
+                    onclick="addToCart(
+                        'Sunglasses',
+                        899,
+                        'https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80'
+                    )"
+                >
+                    🛒 Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <h2>About ShopEase</h2>
+
+    <p>
+        ShopEase is a modern online shopping website where
+        customers can discover electronics, fashion, shoes,
+        accessories and more at affordable prices.
+    </p>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📞 Phone: +91 98765 43210</p>
+
+    <p>📧 Email: support@shopease.com</p>
+
+    <p>📍 Location: Kurnool, Andhra Pradesh, India</p>
+
+</section>
+
+
+<!-- ================= CART OVERLAY ================= -->
+
+<div
+    class="cart-overlay"
+    id="cartOverlay"
+    onclick="closeCart()">
+</div>
+
+
+<!-- ================= CART SIDEBAR ================= -->
+
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>🛒 Your Cart</h2>
+
+        <button
+            class="close-cart"
+            onclick="closeCart()">
+            ×
+        </button>
+
+    </div>
+
+
+    <div id="cartItems">
+
+    </div>
+
+
+    <div class="cart-bottom">
+
+        <div class="total-row">
+
+            <strong>Total</strong>
+
+            <strong id="cartTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+        <button
+            class="checkout-button"
+            onclick="goToCheckout()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
